@@ -67,3 +67,7 @@ function MyComponent(prop1, ...attr) {
 }
 
 ```
+
+## Styling
+
+To keep this project easy to maintain and give it a vanilla look styling primarely changes positioning, not color. There could be exceptions to this, but if (for example) you want to make something grey, preferably use an opacity css property.
