@@ -91,6 +91,22 @@ export default class AppData {
     );
   }
 
+  /**
+   * Adds the sin to the commandment, or updates it when a sin with the same uuid already exists
+   * @param {string} commandment
+   * @param {Sin} sin
+   */
+  async saveSin(commandment, sin) {
+    const sins = this.data.sins[commandment];
+    const index = sins.findIndex((v) => v.uuid === sin.uuid);
+    if (index === -1) {
+      sins.push(sin);
+    } else {
+      sins[index] = sin;
+    }
+    await this.save();
+  }
+
   async deleteSin(commandment, uuid) {
     this.data.sins[commandment] = this.data.sins[commandment].filter(
       (v) => v.uuid != uuid,

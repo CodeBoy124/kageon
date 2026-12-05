@@ -17,9 +17,6 @@ Contributers are welcome. If you make changes, don't forget to read `CONTRIBUTIN
 
 There are still some things I'd like to add, before this is up-to-date, namely:
 
-- [ ] `sin/detail` page
-  - [ ] Creating sins
-  - [ ] Updating sins
 - [ ] `settings` page
   - [ ] Dark mode
   - [ ] Commandment titles
